@@ -17,3 +17,5 @@ _Additional Notes:_
 
 
 _Initial Ideas_
+
+One of my first ideas is to take stepping stones towards a full fledge web-app. First working on a Java program that is completely barebones that works on the terminal. Possibly add JUnit tests to test functionality of my idea. Afterwards, creating a web-based app that is light and mostlikely all front end functionality and slowly integrate backend functionality and new ideas. Along with this, Factional can be solved by linear or recursive calls, so I might to recursive calling in the case that we would like to max out the factional calculator.
