@@ -13,6 +13,28 @@ _Problem Statement_
 
 ***
 
-
 _Initial Ideas_
+
+My first couple steps is to dive into this code, comment out what is what (i.e., file input, array input, etc.) then start trouble shooting the program to see where the differences are.
+
+_Solution_
+
+After many go arounds with trouble shooting, I found 4 problems that occur during the program. 
+
+_Problems:_
+- New line characters mess with the strings
+- Intersections count both upper and lower case 
+- When checking for multiple intersections, only 2 are assumed to be found 
+- When finding intersections, intersections can occur within the same array (i.e., multiple 'the's in the same array)
+
+After working with those problems we found, I was able to find creative solutions that have worked for the three test cases. Here are the solutions.
+
+_Solutions:_
+- Changed the combined lists to combined sets since sets naturally deletes duplicates. Therefore, intersections within the same array cannot occur. 
+- Added regex functionality to check all strings for new line characters and replace all of them with empty space. This will save the strings who have a new line character at the end of their string
+- Added the `.toLowerCase` method to all strings to ensure that we only count the lowercase words, not both lower and upper case.
+- Changed the constraint of how many intersections of 2 to greater than 1 to ensure that we count all intersections instead of the case of 2.
+
+
+
 
