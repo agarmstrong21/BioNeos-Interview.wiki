@@ -23,3 +23,7 @@ One of my first ideas is to take stepping stones towards a full fledge web-app. 
 _After Basic Functionality_
 
 The basic functionality of a factorial calculator was created in Java. I created several JUnit tests that will test random inputs to make sure we receive the correct output on both the linear and recursive functions of factorial. Along with that, there is also a user input executable that users can test their own numbers. But fair warning, with Java limitations, primitive types of _long_ and _int_ can only go so high before resorting to either a negative number or 0.
+
+_Basic Web App_
+
+After creating the basic functionality in Java, I was able to move our research into a web application to dynamically output what the user inputs. At this point, it is strictly bare bones where only the functionality is present with no fluff or additions. After this point, I plan to move the entire page to center, give a little landing dock for the form along with adding the functionality of instead of alerting the user of an answer, changing the answer on screen dynamically without refreshing the page or anything. If I have time, I plan to continue and add some fun three.js numbers or somehting in the background to give it more livelihood.  
