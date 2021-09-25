@@ -19,3 +19,6 @@ _Additional Notes:_
 _Initial Ideas_
 
 One of my first ideas is to take stepping stones towards a full fledge web-app. First working on a Java program that is completely barebones that works on the terminal. Possibly add JUnit tests to test functionality of my idea. Afterwards, creating a web-based app that is light and mostlikely all front end functionality and slowly integrate backend functionality and new ideas. Along with this, Factional can be solved by linear or recursive calls, so I might to recursive calling in the case that we would like to max out the factional calculator.
+
+_After Basic Functionality_
+The basic functionality of a factorial calculator was created in Java. I created several JUnit tests that will test random inputs to make sure we receive the correct output on both the linear and recursive functions of factorial. Along with that, there is also a user input executable that users can test their own numbers. But fair warning, with Java limitations, primitive types of _long_ and _int_ can only go so high before resorting to either a negative number or 0.
