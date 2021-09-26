@@ -30,7 +30,9 @@ After creating the basic functionality in Java, I was able to move our research 
 
 _Final Result_
 
-After working diligently on this project, I have come to a final outcome that I am proud of and willing to present. The final result added a couple more features than I thought I was going to use. The final can find the factorial of a number (5! => 120) and also find the factorial root of a number. (120 => 5!) Along with this, I added a little THREE.js 3D animation in the background to make the program a little bit more lively and more entertaining to look at. I commented within the code of what everything is how it all works. The overall concept of the project is that there are two forms on the html page that contain inputs for factorial and factorial root, whenever a _keyup_ event happens, the form will trigger a Javascript call with in `script.js` to grab the data from the form, then call the `factorialOf()` or the `factorialRootOf()` methods to find the respective answer. Then update the form input dynamically to the answer. 
+After working diligently on this project, I have come to a final outcome that I am proud of and willing to present. The final result added a couple more features than I thought I was going to use. The final can find the factorial of a number (5! => 120) and also find the factorial root of a number. (120 => 5!) Along with this, I added a little THREE.js 3D animation in the background to make the program a little bit more lively and more entertaining to look at. I commented within the code of what everything is how it all works. The overall concept of the project is that there are two forms on the html page that contain inputs for factorial and factorial root, whenever a _keyup_ event happens, the form will trigger a Javascript call with in `script.js` to grab the data from the form, then call the `factorialOf()` or the `factorialRootOf()` methods to find the respective answer. Then update the form input dynamically to the answer.
+ 
+***
 
 ## _Additional Notes_
 
