@@ -1,6 +1,6 @@
 # Solution for Problem #2
 
-_Problem Statement_
+## _Problem Statement_
 
 Using any programming language / library / tools:
 - Create a simple application that can take any number as an input and efficiently calculates the factorial of that input value (Ex:   `3! = 3 * 2 * 1 = 6`  or  `4! = 4 * 3 * 2 * 1 = 24` ). The user should be able to input the value dynamically (not through any code changes) and the output should be displayed to the user. This can be a graphical, command line, or web based interface. Please provide instructions on how to execute this application.
