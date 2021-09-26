@@ -29,7 +29,7 @@ This error probably took me the longest to figure out, the multiple intersection
 
 ## _Solution_
 
-[Solution](Array-Intersections/arrayIntersectionSoln.js)
+[Solution](https://github.com/agarmstrong21/BioNeos-Interview/blob/main/Array-Intersections/arrayIntersectionSoln.js)
 
 After many go arounds with trouble shooting, I found 4 problems that occur during the program. 
 
