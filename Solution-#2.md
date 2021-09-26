@@ -51,5 +51,3 @@ This project contains libraries I have create along with supporting libraries. T
 _Naive Form Validation_
 
 This project does not contain any form validation. It is assumed that the user will only input positive integers that can be factorialed. No testing has been done with any other input other than positive integers. 
-
-_
