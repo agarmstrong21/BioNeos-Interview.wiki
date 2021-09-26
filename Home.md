@@ -15,7 +15,7 @@ _Code provided within this project is sourced by myself, Addison Armstrong, unle
     >-  A new .js script that works as described by the README, and passes the example tests (and any other tests we will run internally)
     >- Enough documentation that we can understand how you achieved the result. We want to hear about the decisions you made to enable your troubleshooting, the resources you used, and the iterations that you went through before you were finished. This documentation can be in the form of a separate text document, code comments, or anything else you feel is appropriate.
 
-[Solution][solution]
+[Solution](Solution2)
 
 
 ## **Problem #2**
@@ -30,3 +30,5 @@ _Additional Notes:_
 - Please provide some documentation describing your reasoning on any design decisions that you made as creating this simple application. This can be in the form of a README, separate documentation, code comments, or anything else you feel is appropriate.
 - Be prepared to discuss your solution and answer questions from our technical team
 - Bonus points for a Web Application solution
+
+[Solution](https://github.com/agarmstrong21/BioNeos-Interview/blob/main/Functional-WebApp)
