@@ -27,7 +27,7 @@ This error probably took me the longest to figure out, the multiple intersection
 
 ***
 
-### _Solution_
+## _Solution_
 
 [Solution](Array-Intersections/arrayIntersectionSoln.js)
 
