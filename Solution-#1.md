@@ -25,7 +25,9 @@ This error was quite tricky to figure out. That we only print out intersections 
 
 This error probably took me the longest to figure out, the multiple intersection found within one array. I assumed that when there is an intersection, that the intersection will occur between the two arrays, not against itself. At first, I took out the `combinedList.forEach()` loop and replaced it with my own `foreach` loop that will check every word within both arrays to see if there is any matches. This worked, but would not work for to print them out later. So I scratched that idea and tried again. I tried of thinking of ways to delete duplicates within the same array using regex, or `.substring()` method, but those would take too much space and take up more runtime. I remembered that a value in Sets may only occur once, so I instead changed the lists (`list1` and `list2`) to be sets (`set1` and `set2`). This helped rid of the multiple intersections within the same array. I realized that I probably should have made all the words lowercase before doing that list to set change, but it still works fine.  
 
-_Solution_
+***
+
+### _Solution_
 
 [Solution](Array-Intersections/arrayIntersectionSoln.js)
 
